@@ -56,6 +56,9 @@ a { color: inherit; }
 .store span { display: block; font-size: 11px; line-height: 1.2; opacity: .8; }
 .store strong { display: block; font-size: 19px; line-height: 1.15; letter-spacing: -.2px; }
 .store.soon { cursor: default; }
+.stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.stores .store { min-width: 190px; }
+.platforms { margin: 12px 0 0; color: var(--muted); font-size: 15px; }
 
 /* ---------- Home ---------- */
 
@@ -94,7 +97,7 @@ a { color: inherit; }
 
 .actions { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 380px; }
 .actions .button { width: 100%; }
-.home .store { margin-bottom: 26px; }
+.home .platforms { margin-bottom: 26px; }
 
 .contacts { margin-top: 26px; color: var(--faint); font-size: 15px; }
 .contacts a { color: var(--muted); }

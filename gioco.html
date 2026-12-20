@@ -11,13 +11,13 @@
 <meta property="og:image" content="https://homedeveloperve.github.io/img/rialto.jpg">
 <link rel="icon" href="img/apple-touch-icon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
 <header class="topbar">
   <a class="brand" href="index.html"><img src="img/icona.jpg" alt="">BarcaVeloxGame</a>
-  <a class="button primary" href="https://apps.apple.com/app/id6817332075">Scarica</a>
+  <a class="button primary" href="#scarica">Scarica</a>
 </header>
 
 <div class="hero">
@@ -125,11 +125,20 @@
 </section>
 
 <div class="cta-wrap">
-  <div class="cta reveal">
+  <div class="cta reveal" id="scarica">
     <img src="img/icona.jpg" alt="">
     <h2>Pronto a salpare?</h2>
-    <p>Gratis su iPhone e iPad, sull'App Store.</p>
-    <a class="button primary" href="https://apps.apple.com/app/id6817332075">Scarica BarcaVeloxGame</a>
+    <p>Gratis su iPhone, iPad e Android: sull'App Store e su Google Play.</p>
+    <div class="stores">
+    <a class="store" href="https://apps.apple.com/app/id6817332075" aria-label="Scarica BarcaVeloxGame su App Store">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+      <div><span>Scarica gratis su</span><strong>App Store</strong></div>
+    </a>
+    <a class="store" href="https://play.google.com/store/apps/details?id=mm.barcaveloxgame" aria-label="Scarica BarcaVeloxGame su Google Play">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>
+      <div><span>Disponibile su</span><strong>Google Play</strong></div>
+    </a>
+    </div>
   </div>
 </div>
 
